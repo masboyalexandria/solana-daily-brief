@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-07",
+  "sol": {
+    "price": 59.53,
+    "change24h": -3.60771068614573
+  },
+  "eligible": 79,
+  "total": 100,
+  "gainers": [
+    {
+      "name": "Grass",
+      "chg": 10.55424
+    },
+    {
+      "name": "Meteora",
+      "chg": 6.38618
+    },
+    {
+      "name": "BCGame Coin",
+      "chg": 5.48137
+    },
+    {
+      "name": "Bonk",
+      "chg": 4.3033
+    },
+    {
+      "name": "MicroStrategy xStock",
+      "chg": 4.06398
+    }
+  ],
+  "losers": [
+    {
+      "name": "Starknet",
+      "chg": -14.5918
+    },
+    {
+      "name": "Backpack",
+      "chg": -8.43101
+    },
+    {
+      "name": "NVIDIA xStock",
+      "chg": -7.18328
+    },
+    {
+      "name": "Collector Crypt",
+      "chg": -5.44854
+    },
+    {
+      "name": "Jupiter",
+      "chg": -4.78924
+    }
+  ],
+  "newPools": [
+    {
+      "name": "T37 / SOL",
+      "address": "F9obV3xzDygt3Yrw5i12CN5qtyNJH54xbyuWk88mQVA4",
+      "dex": "pump-fun",
+      "reserveUsd": 0,
+      "volumeH24": 373.8966122256,
+      "changeH24": 0,
+      "ageHours": 0,
+      "buyRatio": 1,
+      "flags": [
+        "new (<24h)",
+        "thin liquidity (<$10k)",
+        "buy-heavy flow"
+      ]
+    },
+    {
+      "name": "MIU / SOL",
+      "address": "6JJAGN71NcmmqmepHtbUcqiKauuABnJ4yt1ZVGBXWdmN",
+      "dex": "pump-fun",
+      "reserveUsd": 0,
+      "volumeH24": 58.9149442235,
+      "changeH24": 0,
+      "ageHours": 0,
+      "buyRatio": 1,
+      "flags": [
+        "new (<24h)",
+        "thin liquidity (<$10k)",
+        "buy-heavy flow"
+      ]
+    },
+    {
+      "name": "callcat / PUMP",
+      "address": "3QuMHGCdcBHRKvd3Hjndpsm9SUeAfgFfQQNxfFXBcPAB",
+      "dex": "pump-fun",
+      "reserveUsd": 2532.71857781712,
+      "volumeH24": 37.6940157753,
+      "changeH24": 0,
+      "ageHours": 0,
+      "buyRatio": 1,
+      "flags": [
+        "new (<24h)",
+        "thin liquidity (<$10k)",
+        "buy-heavy flow"
+      ]
+    }
+  ],
+  "leaders": [
+    {
+      "name": "ՍЅᎠТ / ՍЅᎠТ",
+      "address": "EDJdCNijPJwEL28mHWQteNDoRC1RfZG1iqB5XezW9bp7",
+      "dex": "meteora-damm-v2",
+      "reserveUsd": 885901800.4492,
+      "volumeH24": 609507178.607904,
+      "changeH24": 15.506,
+      "ageHours": 172.6,
+      "buyRatio": 0.45,
+      "flags": [
+        "deep liquidity (>$100k)"
+      ]
+    },
+    {
+      "name": "SOL / USDC",
+      "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "dex": "orca",
+      "reserveUsd": 14200087.3572,
+      "volumeH24": 94225557.0532632,
+      "changeH24": -3.694,
+      "ageHours": 5301.3,
+      "buyRatio": 0.49,
+      "flags": [
+        "deep liquidity (>$100k)"
+      ]
+    },
+    {
+      "name": "SOL / USDC",
+      "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+      "dex": "raydium-clmm",
+      "reserveUsd": 4676371.0686,
+      "volumeH24": 20096198.1195831,
+      "changeH24": -3.69,
+      "ageHours": 5301.3,
+      "buyRatio": 0.51,
+      "flags": [
+        "deep liquidity (>$100k)"
+      ]
+    }
+  ],
+  "thread": [
+    "Solana Daily Brief — 2026-12-07\nSOL $59.53 (-3.6% 24h). 79 ecosystem coins passed liquidity filters. Thread ↓",
+    "Top gainer: Grass (GRASS) +10.6% in 24h, $16,190,053 volume. Full top-5 in the brief.",
+    "Weakest: Starknet (STRK) -14.6% in 24h. Losers list excludes stablecoins and illiquid names.",
+    "New-pool watch: T37 / SOL on pump-fun, $0 liquidity, 0h old (new (<24h), thin liquidity (<$10k), buy-heavy flow).",
+    "Deepest pool right now: ՍЅᎠТ / ՍЅᎠТ (meteora-damm-v2) at $885,901,800 reserve.",
+    "Every figure traces to CoinGecko market + onchain data. Not financial advice. Data by CoinGecko."
+  ]
+}
