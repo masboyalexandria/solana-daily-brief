@@ -2,6 +2,9 @@
 
 **One line:** a daily Solana market recap generated live from CoinGecko market data and CoinGecko onchain pool data — liquidity-filtered movers, a new-pool risk watch, and liquidity leaders, exportable as Markdown, an X thread, or an embeddable snippet.
 
+- **Live app:** https://masboyalexandria.github.io/solana-daily-brief/
+- **Demo video:** https://youtu.be/lGgw8Ne0bDY
+
 ![Today's movers](docs/movers.png)
 
 A real generated brief is in [`docs/sample-brief.md`](docs/sample-brief.md).
